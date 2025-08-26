@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+22:13:59	7313/7313	---M--	522	error ('<none>')	text/html	date:Tue,%2026%20Aug%202025%2020:13:58%20GMT	https://dragonstore-mobywatel.store/robots.txt		(from )
+22:14:00	7313/7313	---M--	522	error ('<none>')	text/html	date:Tue,%2026%20Aug%202025%2020:13:59%20GMT	https://dragonstore-mobywatel.store/	C:/Users/krysz/Desktop/STRONA1/ewae/dragonstore-mobywatel.store/index.html	(from )
